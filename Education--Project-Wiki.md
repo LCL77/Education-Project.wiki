@@ -4,6 +4,10 @@
 3.stackoverflow.com
 4.mathworks.com
 
+# Datasets
+1. 2013_-_2018_Demographic_Snapshot_Borough (1).csv
+2. 2016-2017_Graduation_Outcomes_Borough (1).csv
+
 # Education Questions:
 
 1. look at why there are so many disabled kids in queens and brooklyn
