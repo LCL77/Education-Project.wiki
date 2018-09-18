@@ -1,6 +1,6 @@
+# Education Questions:
 
-Education Questions:
-Resources: 
+# Resources: 
 1.https://data.cityofnewyork.us 
 2.https://www.data.gov/education/
 3.stackoverflow.com
