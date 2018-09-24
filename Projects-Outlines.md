@@ -96,3 +96,5 @@ plt.show()
 
 
 # Porfolio Subject Options
+
+Data project about how much data there education women’s health versus consuwmr etc 
