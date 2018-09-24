@@ -12,6 +12,23 @@
 # Education Questions:
 
 ## Macro
+
+Another way to do it is take the avg by year for all boroughs
+And plot average by year across all boroughs
+Or total across boroughs too
+Or even better total over population
+Derive the numbers then plot them in 2 dimensions
+Easier to visualize than 3-dim plots
+A 3 dim plot will just be multiple 2 dim plots
+Since borughs as categories not continuous variables
+Because of the laws of physics and mathematics
+If you have 3 variables you have 3 dimensions
+Unless you collapse one by aggregating somehow (eg. Mean/ sum/ whatever)
+Right so you can put it in a bucket by taking an average or a sum
+But youre loosing 1 dimension
+Which is the whole point of data analysis/synthesis/visualization
+How to tell a story by cutting up data in different ways
+
 1. look at why there are so many disabled kids in queens and brooklyn
 1. Look at how much funding goes to the schools in Brooklyn and Queens
 1. Which borough has the highest graduation rate 
